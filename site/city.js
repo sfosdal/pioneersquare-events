@@ -246,7 +246,7 @@
       cssVar: '--v-tmobile',
       color: '#8ad8e0',
       url: 'https://www.mlb.com/mariners/ballpark/events',
-      icon: 'marks/venues/mlb.com.png',
+      icon: 'marks/venues/mariners.png',
       tm: { id: 'KovZpZAEevAA', match: 't-mobile park', fallbackUrl: 'https://www.mlb.com/mariners', exclude: /ballpark tour|flex membership/i },
       soldOut: 'tm',
     },
