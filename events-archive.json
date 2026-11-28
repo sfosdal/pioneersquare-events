@@ -3252,6 +3252,37 @@
    "time": "11:00",
    "url": "https://centralsaloon.com/events/thanksgiving-central-saloon-were-open/",
    "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "RIIO w/ Nathan Nzanga • Faby • Perreo Boys • Goldie Stacs • Rocko y Dayan • Angelica René",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/riio-w-special-guests/",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "The Amity Affliction with blessthefall, Orthodox, and Buried in Spring",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1516625/the-amity-affliction-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-1997645057141",
+   "type": "concert"
   }
  ]
 }
