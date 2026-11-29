@@ -3235,6 +3235,7 @@
    "date": "2026-11-25",
    "time": "22:00",
    "url": "https://www.eventbrite.com/e/black-wednesday-thanksgiving-pre-party-tickets-2004691375870",
+   "soldOut": true,
    "type": "concert"
   },
   {
@@ -3282,6 +3283,90 @@
    "date": "2026-11-27",
    "time": "22:00",
    "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-1997645057141",
+   "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Klondike Gold Rush NHP",
+   "title": "Living Voices: Fly for Freedom",
+   "date": "2026-11-28",
+   "time": "13:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138075",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Nonmodern • Student Nurse • Gailwolf",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/student-nurse-the-femurs-special-guests/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Julian Priester",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Steve Lacy (Not an Event Ticket)",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-steve-lacy-not-seattle-washington-11-28-2026/event/0F006505CBF9342A",
+   "tickets": {
+    "box": 107,
+    "resale": 0,
+    "checked": "2026-11-25T00:20:29.462Z",
+    "from": 60
+   }
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Steve Lacy: Oh yeah? Tour",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/steve-lacy-oh-yeah-tour-seattle-washington-11-28-2026/event/0F006505934273DF",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 174,
+    "checked": "2026-11-25T00:20:32.082Z",
+    "from": 191.65
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Victory Hall",
+   "title": "Bassrush Presents Blanke x Virtual Riot",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6a865b6969326600019ad9a8",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "TVBOO with Doctor P, TwoPercent, Ozztin",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1541145/tvboo-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-1997645282816",
    "type": "concert"
   }
  ]
