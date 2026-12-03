@@ -130,6 +130,17 @@
       url: 'https://babaobscura.com/schedule',
       icon: 'marks/venues/babaobscura.com.png',
     },
+    'Seattle SantaCon': {
+      geo: [47.6017, -122.3343],
+      capacity: 2000,
+      festival: true,
+      type: 'community',
+      cssVar: '--v-santacon',
+      color: '#ff9aa8',
+      url: 'https://seattlesantacon.org/',
+      feed: { kind: 'linked', url: 'https://seattlesantacon.org/', match: /eventbrite\.com\/e\/seattle-santacon/, max: 2, weekly: true },
+      icon: 'marks/venues/seattlesantacon.org.png',
+    },
     'Central Saloon': { // 207 1st Ave S, Seattle's oldest bar (1892) and a 300-cap club; its own WordPress calendar
       geo: [47.6006, -122.3344],
       capacity: 300,
@@ -303,7 +314,7 @@
   ];
 
   // The filter panel's starting state: every room on, nothing off.
-  var DEFAULT_ON = ['Baba Yaga', 'Axis Pioneer Square', 'Central Saloon', 'Seattle Jazz Fellowship', 'Trinity Nightclub', 'Nordo', 'Occidental Square', "Owl 'n Thistle", 'Klondike Gold Rush NHP', 'Around Pioneer Square', 'Lumen Field', 'T-Mobile Park', 'WAMU Theater', 'Showbox SoDo', 'Waterfront Park', 'Baba Obscura', 'Victory Hall'];
+  var DEFAULT_ON = ['Baba Yaga', 'Axis Pioneer Square', 'Central Saloon', 'Seattle Jazz Fellowship', 'Trinity Nightclub', 'Nordo', 'Occidental Square', "Owl 'n Thistle", 'Klondike Gold Rush NHP', 'Around Pioneer Square', 'Lumen Field', 'T-Mobile Park', 'WAMU Theater', 'Showbox SoDo', 'Waterfront Park', 'Baba Obscura', 'Victory Hall', 'Seattle SantaCon'];
   var DEFAULT_OFF = [];
   var PREFS_KNOWN_FROM = null; // no default-off venue yet, so nothing for saved prefs to be told about
 
@@ -333,6 +344,7 @@
     ['venue', "Owl 'n Thistle"], ['venue', 'Klondike Gold Rush NHP'], ['venue', 'Waterfront Park'],
     ['venue', 'Axis Pioneer Square'], ['venue', 'Baba Obscura'], // 2026-10-29: 30 slots, still six digits
     ['venue', 'Victory Hall'], // 2026-11-03: the DICE venues, 31 slots, 6 digits
+    ['venue', 'Seattle SantaCon'],
   ];
 
   var WORDS = {
