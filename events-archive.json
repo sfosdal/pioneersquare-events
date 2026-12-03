@@ -3471,6 +3471,30 @@
    "date": "2026-12-01",
    "time": "20:00:00",
    "url": "https://www.axs.com/events/1580827/yung-gravy-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Silver Torches • Mountain Holler // Live Band in Seattle Taping!",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/silver-torches-live-band-in-seattle-taping/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Art Sale: Private Preview Night",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/holiday-art-sale-private-preview-night/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Preview Night: Self-Portraits That Tell Stories",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/preview-night-self-portraits-that-tell-stories/",
+   "type": "community"
   }
  ]
 }
