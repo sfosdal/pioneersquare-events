@@ -3559,6 +3559,91 @@
    "time": "22:00",
    "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000109576585",
    "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Tape B: 2-Day Pass",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.ticketmaster.com/tape-b-2day-pass-seattle-washington-12-04-2026/event/0F0064F4CB69E2C8",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Wamu Theater Amplified: 2-Day Tape B (Not an Event Ticket)",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-2day-tape-b-seattle-washington-12-04-2026/event/0F0064F899EAADA4"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Gnome for the Holidays",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://downtownseattle.org/event/gnome-for-the-holidays/",
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "23rd Annual Aspj – Night 1",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/23rd-annual-aspj/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "The Traitors: Murder Mystery",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/the-traitors-murder-mystery/",
+   "type": "community"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Tape B",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/tape-b-seattle-washington-12-04-2026/event/0F0064F4C041D0B7",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Tape B (Not an Event Ticket)",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-tape-b-not-seattle-washington-12-04-2026/event/0F0064F713DBDB32"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Alex Chadsey Trio",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Frost Children with Kuru",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1587773/frost-children-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-2000102910647",
+   "type": "concert"
   }
  ]
 }
