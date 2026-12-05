@@ -3022,7 +3022,13 @@
    "date": "2026-11-19",
    "time": "19:00:00",
    "url": "https://www.ticketmaster.com/seattle-sounders-fc-vs-real-salt-seattle-washington-11-19-2026/event/0F00654770402879",
-   "type": "sports"
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-14T18:28:14.580Z",
+    "from": 48.4
+   }
   },
   {
    "venue": "Seattle Jazz Fellowship",
