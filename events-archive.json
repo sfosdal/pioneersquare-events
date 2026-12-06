@@ -3650,6 +3650,120 @@
    "time": "22:00",
    "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-2000102910647",
    "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "23rd Annual Aspj – Night 2",
+   "date": "2026-12-05",
+   "time": "07:00",
+   "url": "https://centralsaloon.com/events/23rd-annual-aspj-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Winter Pavilion Holiday Market",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/winter-pavilion-holiday-market/?date=202612051100",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle SantaCon",
+   "title": "Seattle SantaCon 2026",
+   "date": "2026-12-05",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/seattle-santacon-2026-tickets-1976780015239",
+   "type": "community"
+  },
+  {
+   "venue": "Klondike Gold Rush NHP",
+   "title": "Living Voices: Within the Silence",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138077",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Hemlock Market",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "url": "https://pioneersquare.org/our-events/hemlock-market-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612051500",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Saturday Shenanigans at Gallery Erato: Channel Redd",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/saturday-shenanigans-at-gallery-erato-channel-redd/",
+   "type": "community"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Tape B",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/tape-b-seattle-washington-12-05-2026/event/0F0064F4C3DCD65E",
+   "type": "concert",
+   "tickets": {
+    "box": 1514,
+    "resale": 49,
+    "checked": "2026-12-02T01:17:38.982Z",
+    "from": 60
+   }
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Whitechapel with Netherwalker, The Acacia Strain, Chelsea Grin",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1479294/whitechapel-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Tape B (Not an Event Ticket)",
+   "date": "2026-12-05",
+   "time": "19:05:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-tape-b-not-seattle-washington-12-05-2026/event/0F0064F89A47AE5C",
+   "tickets": {
+    "box": 200,
+    "resale": 0,
+    "checked": "2026-12-02T01:17:54.690Z",
+    "from": 35
+   }
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Wayne Horvitz",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74-8zwd5-hen2e-w9saz",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-2000106211520",
+   "type": "concert"
   }
  ]
 }
