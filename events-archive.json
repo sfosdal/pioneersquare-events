@@ -3829,6 +3829,73 @@
    "type": "concert",
    "status": "cancelled",
    "statusSince": "2026-10-31T05:10:25.399Z"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-12-07",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Railroad Way Game Day Activations",
+   "date": "2026-12-07",
+   "time": "10:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/railroad-way-game-day-activations/?date=202612071000",
+   "type": "community"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. Dallas Cowboys",
+   "date": "2026-12-07",
+   "time": "17:15:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-dallas-cowboys-seattle-washington-12-07-2026/event/0F006482E68C74B1",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-06T20:26:04.449Z",
+    "from": 154.7
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Rock ‘n’ Roll Fantasy Camp Presents: Sounds of Seattle: Vol. 2 || Performance!",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "url": "https://centralsaloon.com/events/rock-n-roll-fantasy-camp-presents-sounds-of-seattle-vol-2-performance/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-tp43f-tdhz8-dfs66",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Seahawks vs. Cowboys Post-Game Get-Down w/ Wavvvy Dance Party",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "url": "https://centralsaloon.com/events/seahawks-vs-cowboys-afterparty-w-wavvvy-dance-party-2/",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   }
   }
  ]
 }
