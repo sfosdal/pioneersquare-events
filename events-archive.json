@@ -3896,6 +3896,30 @@
      "ABC"
     ]
    }
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Covers for Cancer: Element 47 • Merchant Mariner • The Getaways",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/covers-for-cancer-element-47-merchant-mariner-the-getaways/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Youth Jam Session",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/all-ages-jam-session-etyrm-2jj4l-pgb9y-k3mnj-lw6e7",
+   "type": "concert"
   }
  ]
 }
