@@ -3920,6 +3920,22 @@
    "time": "19:30",
    "url": "https://seattlejazzfellowship.org/events/all-ages-jam-session-etyrm-2jj4l-pgb9y-k3mnj-lw6e7",
    "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Hearth Salon | The Quitting Party",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/hearth-salon-the-quitting-party/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "The Red Permanence with Special Guests",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/the-red-permanence-with-special-guests/",
+   "type": "concert"
   }
  ]
 }
