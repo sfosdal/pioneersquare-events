@@ -3936,6 +3936,76 @@
    "time": "19:00",
    "url": "https://centralsaloon.com/events/the-red-permanence-with-special-guests/",
    "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Second Thursday: Live Music Lunch Hour with Sarah Fletcher",
+   "date": "2026-12-10",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/second-thursday-live-music-lunch-hour-with-sarah-fletcher/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Musical Theatre Trivia",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/musical-theatre-trivia/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Dogstrum • W.I.T. • Special Guests",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/dogstrum-w-special-guests/",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Christmas with CeCe Winans featuring Angie Winans & Debbie Winans",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/christmas-with-cece-winans-featuring-angie-seattle-washington-12-10-2026/event/0F0064E2D49DBD86",
+   "type": "concert",
+   "tickets": {
+    "box": 531,
+    "resale": 56,
+    "checked": "2026-12-10T00:37:59.716Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Christmas with CeCe Winans | Official Ticket + Hotel Packages",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://travel.ticketmaster.com/en-US/event/140287175/pf?_uid=ac74da7d-8f54-4d50-8b7e-dbdb135f1d70&utm_source=TPR&utm_medium=TMADP_ChristmasWithCeCeWinans1210",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Brian Kirk",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74-8zwd5-hen2e",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000109627738",
+   "type": "concert"
   }
  ]
 }
