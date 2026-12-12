@@ -4006,6 +4006,69 @@
    "time": "22:00",
    "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000109627738",
    "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Yoga in Pioneer Square with Nancy Nomellini from Mother Yoga Studio",
+   "date": "2026-12-11",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/holiday-yoga-in-pioneer-square-with-nancy-nomellini-from-mother-yoga-studio/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Music + Life Drawing with Dxvincenzo – Cello & Soundscapes",
+   "date": "2026-12-11",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/live-music-life-drawing-with-dxvincenzo-cello-soundscapes/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Jazz Night at Browne Family Vineyards",
+   "date": "2026-12-11",
+   "time": "17:30",
+   "url": "https://pioneersquare.org/our-events/holiday-jazz-night-at-browne-family-vineyards/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Hail Santa: Night 1",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/hail-santa-night-1/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "George Fludas",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74-8zwd5",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Hedex with Sir Kutz, Bambú",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1637294/hedex-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-2000105056064",
+   "type": "concert"
   }
  ]
 }
