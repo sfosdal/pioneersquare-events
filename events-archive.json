@@ -4069,6 +4069,161 @@
    "time": "22:00",
    "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-2000105056064",
    "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Holiday Ice Skating Rink in Occidental Square",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://downtownseattle.org/event/holiday-ice-skating-rink-in-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Introduction to Stained Glass",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/introduction-to-stained-glass-7/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Day Made Holiday Market",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/day-made-holiday-market/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Winter Pavilion Holiday Market",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/winter-pavilion-holiday-market/?date=202612121100",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Winter Moon Tea Tasting",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/winter-moon-tea-tasting/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle SantaCon",
+   "title": "Seattle SantaCon 2026",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/seattle-santacon-2026-tickets-1976780015239",
+   "type": "community"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Occidental Square Holiday Bazaar",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://downtownseattle.org/event/occidental-square-holiday-bazaar/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Korean Ink Wash Painting Workshop: Sagunja-Plum Blossoms",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/korean-ink-wash-painting-workshop-sagunja-plum-blossoms/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Music: Single Bodies",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/live-music-single-bodies/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Cone and Steiner Holiday Market",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/cone-and-steiner-holiday-market/",
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612121500",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Hail Santa Xvi : Night 2",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/hail-santa-xvi-night-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: More The Merrier (Not an Event Ticket)",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-more-the-merrier-seattle-washington-12-12-2026/event/0F00653DEFEF2026",
+   "tickets": {
+    "box": 180,
+    "resale": 0,
+    "checked": "2026-12-10T02:01:04.602Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "White Rabbit Group Presents More The Merrier ft. Two Friends (18+)",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/white-rabbit-group-presents-more-the-seattle-washington-12-12-2026/event/0F00653BD3A7CE56",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 1553,
+    "resale": 0,
+    "checked": "2026-12-10T02:01:07.420Z",
+    "from": 54.75
+   }
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "George Colligan",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-jbad7-mx3x9",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Angine de Poitrine with zouz",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1497554/angine-de-poitrine-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-2000107266676",
+   "type": "concert"
   }
  ]
 }
