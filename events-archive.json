@@ -4297,6 +4297,47 @@
      "Fox"
     ]
    }
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Dead Bars • Terra Nobody // Live Band In Seattle Taping",
+   "date": "2026-12-14",
+   "time": "06:00",
+   "url": "https://centralsaloon.com/events/dead-bars-terra-nobody-live-band-in-seattle-taping/",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-14",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-12-14",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-tp43f-tdhz8-6x27z",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Victoria Monet (Not an Event Ticket)",
+   "date": "2026-12-14",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-victoria-monet-not-seattle-washington-12-14-2026/event/0F006522AA649C55",
+   "status": "cancelled",
+   "statusSince": "2026-11-13T20:37:37.557Z"
   }
  ]
 }
