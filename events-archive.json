@@ -4338,6 +4338,30 @@
    "url": "https://www.ticketmaster.com/wamu-theater-amplified-victoria-monet-not-seattle-washington-12-14-2026/event/0F006522AA649C55",
    "status": "cancelled",
    "statusSince": "2026-11-13T20:37:37.557Z"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-15",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Weep Wave • Tumors // Live Band In Seattle Taping!",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/band-in-seattle-season-12-8/",
+   "type": "concert"
   }
  ]
 }
