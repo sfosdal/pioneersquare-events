@@ -4362,6 +4362,38 @@
    "time": "18:00",
    "url": "https://centralsaloon.com/events/band-in-seattle-season-12-8/",
    "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "The Loom",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/the-loom/",
+   "type": "community"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-16",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "TV Star • 44Go // Band In Seattle – Live Taping!",
+   "date": "2026-12-16",
+   "time": "18:30",
+   "url": "https://centralsaloon.com/events/tv-star-44go-live-band-in-seattle-taping/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Tending the Altar | Oracles & Archetypes",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/tending-the-altar-oracles-archetypes/",
+   "type": "community"
   }
  ]
 }
