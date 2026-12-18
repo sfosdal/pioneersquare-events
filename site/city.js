@@ -284,6 +284,7 @@
       cssVar: '--v-sodo',
       color: '#aab8d6',
       url: 'https://www.showboxpresents.com/events/all',
+      tm: { id: 'KovZpa6Mee,KovZpZAE777A,KovZpZAJvEJA', match: '', fallbackUrl: 'https://www.showboxpresents.com/events', secondary: true },
       icon: 'marks/venues/showboxpresents.com.png',
       alias: /showbox sodo/i,
     },
