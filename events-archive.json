@@ -4442,6 +4442,61 @@
    "time": "22:00",
    "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000110662834",
    "type": "concert"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-18",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Music: The Tim Park Jazz Ensemble",
+   "date": "2026-12-18",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/live-music-the-tim-park-jazz-ensemble/",
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "College Radio – EP Release w/ Living With A Bear • Digital Darlings",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/college-radio-ep-release-w-living-with-a-bear-digital-darlings/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Brittany Anjou",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-jbad7-9ypak",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Colors Presents: R&B Only",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1606975/colors-presents-r-b-only-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-2000106145322",
+   "type": "concert"
   }
  ]
 }
