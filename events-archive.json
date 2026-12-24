@@ -4641,6 +4641,14 @@
    "time": "",
    "url": "https://owlnthistle.com/live-music-schedule",
    "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Music: The Dickens Carolers",
+   "date": "2026-12-23",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/live-music-the-dickens-carolers/",
+   "type": "community"
   }
  ]
 }
